@@ -1,3 +1,3 @@
 # AllayChill
 
-Website: https://allaychill.github.io/AllayChill/
+Website: https://allaychill.github.io
